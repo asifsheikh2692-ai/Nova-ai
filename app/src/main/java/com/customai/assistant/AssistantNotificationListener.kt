@@ -44,7 +44,7 @@ class AssistantNotificationListener : NotificationListenerService() {
         val timeStr = SimpleDateFormat("HH:mm", Locale.getDefault()).format(Date(sbn.postTime))
         synchronized(recent) {
             recent.add(0, CachedNotification(appLabel, title, text, timeStr))
-            while (recent.size > 25) recent.removeAt(recent.lastIndex)
+            while (recent.size > 30) recent.removeAt(recent.lastIndex)
         }
     }
 

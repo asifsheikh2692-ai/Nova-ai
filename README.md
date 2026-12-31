@@ -1,34 +1,9 @@
-# Nova AI (100% Free Custom Android Assistant)
+# Nova AI v1.1 (100% Free Custom Android Assistant)
 
-Built for **Samsung Galaxy A34 5G (One UI)** — native Kotlin + Jetpack Compose.
+Upgraded for **Samsung Galaxy A34 5G (One UI)**.
 
-## What's Included (Phase 1)
-- **Full Phone Control (No Root):** `AccessibilityService` (read screen, tap text, type text, scroll, back, home, notifications).
-- **Notification Reader:** `NotificationListenerService` captures recent notifications.
-- **Device Actions:** Open apps, battery status, set alarms, adjust media volume.
-- **Free AI Brain:** Uses **Google AI Studio Gemini API (free tier)** with function calling.
-- **Custom Voice Wake-Up:** Foreground microphone service (`WakeWordService`) listening for your custom wake phrase.
-- **Full Customization:** Assistant name, wake phrase, personality/system prompt, voice speed/pitch, auto-speak, and blocked safety apps (PhonePe, GPay, Paytm pre-blocked).
-- **Free Cloud APK Build:** Includes `.github/workflows/build-apk.yml` so GitHub Actions compiles your `.apk` automatically (no Android Studio needed).
-
-## How to Build & Install on Your Galaxy A34 5G (100% Free)
-1. Get a free Gemini API key from https://aistudio.google.com/apikey
-2. Create a free GitHub repository, upload all files from this folder (including `.github/workflows/build-apk.yml`).
-3. Open the **Actions** tab on GitHub -> **Build Debug APK** -> download `NovaAI-debug-apk` (`app-debug.apk`).
-4. Install `app-debug.apk` on your Galaxy A34 5G (allow "Install unknown apps" for your browser/files app).
-5. Open **Nova AI -> Customize**:
-   - Paste your free Gemini API key and tap **Save Settings**.
-   - Tap **Enable Screen** -> enable Nova AI under Accessibility (Installed apps).
-   - Tap **Enable Notifs** -> allow Nova AI notification access.
-   - Tap **Start Wake Word** to test hands-free wake up.
-
-## Important Samsung One UI Settings (So It Never Gets Killed)
-- **Settings -> Apps -> Nova AI -> Battery -> Unrestricted**
-- **Settings -> Device care -> Battery -> Background usage limits -> Never auto sleeping apps -> add Nova AI**
-- Optional instant launch: **Settings -> Advanced features -> Side button -> Open app -> Nova AI**
-
-## Next Upgrades We Can Add
-- True offline low-battery wake word (**Vosk** / **openWakeWord** model).
-- Multi-step autonomous screen loop (keep observing & tapping until a task finishes).
-- Custom routines/macros ("Bedtime", "Drive mode", "Study mode").
-- Floating overlay bubble.
+## What's New in v1.1
+- **Multi-AI Router & Auto-Failover:** Supports **Gemini (`gemini-3.5-flash-lite`)**, **Groq (`llama-3.3-70b-versatile`)**, and **OpenRouter (free pool)**. Paste multiple comma-separated keys per provider for automatic rotation when rate limits hit.
+- **Instant Offline Command Engine:** Runs `battery`, `time`, `notifications`, `volume`, `alarm`, `open <app>`, `home`, `back`, `scroll`, `read screen`, `quick settings`, and `tap <text>` in milliseconds with **zero API calls and zero internet**.
+- **34 Languages Built-In:** Separate dropdowns for **Voice Input Language** (e.g. Hindi) and **AI Reply & Speech Language** (e.g. English or Hinglish).
+- **Smooth Gemini-Style UI:** Gradient AMOLED design, glowing thinking animation, floating pill input bar, quick-action chips, engine source badges (`Offline`, `Gemini`, `Groq`, `OpenRouter`), and a **1-tap Wake Word chip** in the top bar.
