@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Nova AI</string>
+    <string name="accessibility_service_desc">Allows your custom AI assistant to read screen content, tap buttons, scroll, and type on your behalf when you ask.</string>
+</resources>
