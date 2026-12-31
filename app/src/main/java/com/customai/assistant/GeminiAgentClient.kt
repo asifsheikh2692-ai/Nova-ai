@@ -23,7 +23,7 @@ class GeminiAgentClient(
         .readTimeout(40, TimeUnit.SECONDS)
         .build()
 
-    private val model = "gemini-2.5-flash"
+    private val model = "gemini-3.5-flash-lite"
 
     suspend fun ask(userMessage: String, config: AssistantConfig): AgentResult = withContext(Dispatchers.IO) {
         if (config.geminiApiKey.isBlank()) {
